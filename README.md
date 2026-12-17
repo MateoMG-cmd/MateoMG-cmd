@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="MateoMG · Software Engineer y fundador de Weddell. IA local, automatización, web e infraestructura." width="100%">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/title-light-v1.svg"><img src="assets/title-dark-v1.svg" alt="MateoMG · Software Engineer y fundador de Weddell. IA local, automatización, web e infraestructura." width="100%"></picture>
 </p>
 
 <p align="center">
@@ -8,16 +8,19 @@
   <a href="https://github.com/MateoMG-cmd?tab=repositories"><img src="https://img.shields.io/badge/Repositorios-0d0d11?style=for-the-badge&logo=github&logoColor=5ee08a" alt="Repositorios"></a>
 </p>
 
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sphere-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sphere-light-v1.svg"><img src="assets/sphere-dark-v1.svg" alt="Esfera hecha de cuadritos verdes" width="368"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/wave-light-v1.svg"><img src="assets/wave-dark-v1.svg" alt="Onda de cuadritos verdes animada" width="100%"></picture>
+</p>
+
 Construyo producto de punta a punta: desde la interfaz hasta el servidor que la mantiene en línea. Dirijo **[Weddell](https://weddell.lat)**, donde diseño y opero sitios, automatizaciones y bots para negocios, y publico como código abierto las herramientas que me hubiera gustado encontrar.
 
-## En qué me enfoco
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-enfoque-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-enfoque-light-v1.svg"><img src="assets/sec-enfoque-dark-v1.svg" alt="En qué me enfoco: IA que corre en tu equipo. Modelos abiertos de voz, imagen y video empaquetados como apps de escritorio que cualquiera instala, con aceleración por GPU cuando existe y respaldo en la nube cuando no. Seguridad para el trabajo con agentes. Herramientas para que los asistentes de código no lean ni filtren secretos. Automatización confiable. Flujos con manejo de errores, reintentos, idempotencia y validación antes de llegar a producción. Infraestructura que se mantiene sola. Contenedores, despliegue continuo, CDN y monitoreo para servicios que atienden a clientes reales." width="100%"></picture>
 
-- **IA que corre en tu equipo.** Modelos abiertos de voz, imagen y video empaquetados como apps de escritorio que cualquiera instala, con aceleración por GPU cuando existe y respaldo en la nube cuando no.
-- **Seguridad para el trabajo con agentes.** Herramientas para que los asistentes de código no lean ni filtren secretos.
-- **Automatización confiable.** Flujos con manejo de errores, reintentos, idempotencia y validación antes de llegar a producción.
-- **Infraestructura que se mantiene sola.** Contenedores, despliegue continuo, CDN y monitoreo para servicios que atienden a clientes reales.
-
-## Proyectos
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-proyectos-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-proyectos-light-v1.svg"><img src="assets/sec-proyectos-dark-v1.svg" alt="Proyectos" width="100%"></picture>
 
 <!-- Esta sección se actualiza sola cada día con .github/workflows/perfil.yml: cada repositorio público con descripción aparece aquí como tarjeta. -->
 <!-- PROYECTOS:INICIO -->
@@ -33,7 +36,7 @@ Construyo producto de punta a punta: desde la interfaz hasta el servidor que la 
 </table>
 <!-- PROYECTOS:FIN -->
 
-## Stack
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-stack-light-v1.svg"><img src="assets/sec-stack-dark-v1.svg" alt="Stack" width="100%"></picture>
 
 | Área | Tecnologías |
 |---|---|
@@ -45,13 +48,8 @@ Construyo producto de punta a punta: desde la interfaz hasta el servidor que la 
 | **Automatización** | n8n · webhooks · bots de Discord · CLI y hooks de pre-commit |
 | **Distribución** | Instaladores NSIS (Windows) · paquetes .deb · apps de macOS · PyPI/pipx |
 
-## Cómo trabajo
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-trabajo-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-trabajo-light-v1.svg"><img src="assets/sec-trabajo-dark-v1.svg" alt="Cómo trabajo: Termino lo que empiezo. Instalador, documentación, pruebas y CI incluidos, no solo el código. Pruebo donde se va a usar. CI en Windows, macOS y Linux para las herramientas; celular y escritorio para la web. Seguridad por defecto. Secretos fuera del código, credenciales por referencia, nada de datos de usuarios en registros. Sin dependencias innecesarias. Si se puede resolver con la biblioteca estándar, así se queda." width="100%"></picture>
 
-- **Termino lo que empiezo.** Instalador, documentación, pruebas y CI incluidos, no solo el código.
-- **Pruebo donde se va a usar.** CI en Windows, macOS y Linux para las herramientas; celular y escritorio para la web.
-- **Seguridad por defecto.** Secretos fuera del código, credenciales por referencia, nada de datos de usuarios en registros.
-- **Sin dependencias innecesarias.** Si se puede resolver con la biblioteca estándar, así se queda.
-
-## Contacto
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-contacto-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-contacto-light-v1.svg"><img src="assets/sec-contacto-dark-v1.svg" alt="Contacto" width="100%"></picture>
 
 ¿Tienes un proyecto, una idea o un problema que automatizar? Escríbeme desde [weddell.lat](https://weddell.lat) o abre un issue en cualquiera de mis repositorios.
