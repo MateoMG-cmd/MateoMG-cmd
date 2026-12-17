@@ -36,17 +36,9 @@ Construyo producto de punta a punta: desde la interfaz hasta el servidor que la 
 </table>
 <!-- PROYECTOS:FIN -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-stack-light-v1.svg"><img src="assets/sec-stack-dark-v1.svg" alt="Stack" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-stack-dark-v2.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-stack-light-v2.svg"><img src="assets/sec-stack-dark-v2.svg" alt="Stack. Lenguajes: Python, JavaScript, HTML, CSS, Bash, Java. Frontend y 3D: HTML, CSS, JavaScript, three.js, GSAP, Canvas, WebGL. Backend y apps: Node.js, Python, discord.js, Gradio, pywebview, REST. IA y ML: PyTorch, Diffusers, FLUX, Wan 2.2, Whisper, Chatterbox TTS, MCP. DevOps e infraestructura: Docker, nginx, Linux, Cloudflare, GitHub Actions, Git, Coolify. Automatización: n8n, webhooks, bots de Discord, CLI y hooks de pre-commit. Distribución: Instaladores NSIS (Windows), paquetes .deb, apps de macOS, PyPI/pipx." width="100%"></picture>
 
-| Área | Tecnologías |
-|---|---|
-| **Lenguajes** | <img src="https://skillicons.dev/icons?i=python,js,html,css,bash,java&theme=dark" height="40" alt="Python, JavaScript, HTML, CSS, Bash, Java"> |
-| **Frontend y 3D** | <img src="https://skillicons.dev/icons?i=html,css,js,threejs&theme=dark" height="40" alt="HTML, CSS, JavaScript, three.js"> &nbsp;GSAP · Canvas · WebGL |
-| **Backend y apps** | <img src="https://skillicons.dev/icons?i=nodejs,python,discordjs&theme=dark" height="40" alt="Node.js, Python, discord.js"> &nbsp;Gradio · pywebview · REST |
-| **IA y ML** | <img src="https://skillicons.dev/icons?i=pytorch&theme=dark" height="40" alt="PyTorch"> &nbsp;Diffusers · FLUX · Wan 2.2 · Whisper · Chatterbox TTS · MCP |
-| **DevOps e infraestructura** | <img src="https://skillicons.dev/icons?i=docker,nginx,linux,cloudflare,githubactions,git&theme=dark" height="40" alt="Docker, nginx, Linux, Cloudflare, GitHub Actions, Git"> &nbsp;Coolify |
-| **Automatización** | n8n · webhooks · bots de Discord · CLI y hooks de pre-commit |
-| **Distribución** | Instaladores NSIS (Windows) · paquetes .deb · apps de macOS · PyPI/pipx |
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-rachas-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-rachas-light-v1.svg"><img src="assets/sec-rachas-dark-v1.svg" alt="Rachas de contribuciones en GitHub: 161 contribuciones en el último año. Racha actual: 1 día (hasta el 16 dic 2026). Racha más larga: 5 días (13 nov 2026 – 17 nov 2026). Calendario de 53 semanas, del 14 dic 2025 al 16 dic 2026, con 12 días con actividad." width="100%"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sec-trabajo-dark-v1.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sec-trabajo-light-v1.svg"><img src="assets/sec-trabajo-dark-v1.svg" alt="Cómo trabajo: Termino lo que empiezo. Instalador, documentación, pruebas y CI incluidos, no solo el código. Pruebo donde se va a usar. CI en Windows, macOS y Linux para las herramientas; celular y escritorio para la web. Seguridad por defecto. Secretos fuera del código, credenciales por referencia, nada de datos de usuarios en registros. Sin dependencias innecesarias. Si se puede resolver con la biblioteca estándar, así se queda." width="100%"></picture>
 
