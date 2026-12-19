@@ -1,0 +1,63 @@
+{
+ "enfoque": [
+  [
+   "IA que corre en tu equipo.",
+   [
+    "Modelos abiertos de voz, imagen y video empaquetados",
+    "como apps de escritorio que cualquiera instala, con aceleración por GPU cuando existe",
+    "y respaldo en la nube cuando no."
+   ]
+  ],
+  [
+   "Seguridad para el trabajo con agentes.",
+   [
+    "Herramientas para que los asistentes de",
+    "código no lean ni filtren secretos."
+   ]
+  ],
+  [
+   "Automatización confiable.",
+   [
+    "Flujos con manejo de errores, reintentos, idempotencia y",
+    "validación antes de llegar a producción."
+   ]
+  ],
+  [
+   "Infraestructura que se mantiene sola.",
+   [
+    "Contenedores, despliegue continuo, CDN y",
+    "monitoreo para servicios que atienden a clientes reales."
+   ]
+  ]
+ ],
+ "trabajo": [
+  [
+   "Termino lo que empiezo.",
+   [
+    "Instalador, documentación, pruebas y CI incluidos, no solo",
+    "el código."
+   ]
+  ],
+  [
+   "Pruebo donde se va a usar.",
+   [
+    "CI en Windows, macOS y Linux para las herramientas;",
+    "celular y escritorio para la web."
+   ]
+  ],
+  [
+   "Seguridad por defecto.",
+   [
+    "Secretos fuera del código, credenciales por referencia, nada",
+    "de datos de usuarios en registros."
+   ]
+  ],
+  [
+   "Sin dependencias innecesarias.",
+   [
+    "Si se puede resolver con la biblioteca estándar, así",
+    "se queda."
+   ]
+  ]
+ ]
+}

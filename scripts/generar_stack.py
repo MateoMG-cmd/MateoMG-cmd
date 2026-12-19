@@ -32,12 +32,7 @@ def svg(tema):
     o.append(f'<?xml version="1.0" encoding="UTF-8"?>\n<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{alto}" viewBox="0 0 {W} {alto}" role="img" aria-label="{html.escape(alt)}"><title>{html.escape(alt)}</title>')
     o.append(f'<style>text{{font-family:\'Segoe UI\',-apple-system,Helvetica,Arial,sans-serif}}.tx{{fill:{c["txt"]}}}.mu{{fill:{c["mute"]}}}.ic{{fill:{c["ic"]}}}.t{{fill:{c["tile"]};stroke:{c["tborde"]};stroke-width:1.5}}.up{{opacity:0}}@media (prefers-reduced-motion:reduce){{.up{{opacity:1!important}}animateTransform,animate{{display:none}}}}</style>')
     o.append(f'<rect x="1" y="1" width="{W-2}" height="{alto-2}" rx="16" fill="{c["bg"]}" stroke="{c["borde"]}" stroke-width="2"/>')
-    o.append(f'<defs><pattern id="g" x="{PAD}" y="{PAD}" width="20" height="20" patternUnits="userSpaceOnUse"><rect width="16" height="16" rx="3" fill="{c["cuad"]}"/></pattern></defs><rect x="{PAD}" y="{PAD}" width="{W-2*PAD}" height="16" fill="url(#g)"/>')
-    # tira de cuadritos que se enciende de izquierda a derecha, como el encabezado de las otras secciones
-    for k in range(8):
-        col = c["v4"] if k < 3 else c["v1"]
-        o.append(f'<rect x="{PAD+20*k}" y="{PAD}" width="16" height="16" rx="3" fill="{col}" class="up"><animate attributeName="opacity" begin="{k*0.06:.2f}s" dur="0.4s" values="0;1" fill="freeze"/></rect>')
-    o.append(f'<text x="{PAD}" y="72" font-size="30" font-weight="700" class="tx">Stack</text>')
+    o.append(f'<text x="32" y="62" font-size="30" font-weight="700" class="tx">Stack</text><rect x="32" y="78" width="0" height="3" rx="1.5" fill="{c["v4"]}"><animate attributeName="width" begin="0.15s" dur="0.7s" values="0;56" fill="freeze"/></rect>')
     n = 0
     for r, (nombre, items) in enumerate(FILAS):
         y0 = 104 + r*152
