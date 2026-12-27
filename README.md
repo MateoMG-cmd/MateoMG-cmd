@@ -18,11 +18,7 @@ Construyo producto de punta a punta: desde la interfaz hasta el servidor que la 
 <!-- PROYECTOS:INICIO -->
 <table>
   <tr>
-    <td width="50%" valign="top"><a href="https://github.com/MateoMG-cmd/agentleak"><img src="assets/proyectos/agentleak.svg" alt="Agentleak: Find secrets exposed to AI coding agents (Claude Code, Cursor, Gemini, Windsurf, Aider) and lock them down. Zero-dependency Python CLI, pre-commit hook and GitHub Action." width="100%"></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/MateoMG-cmd/n8n-workflow-pro"><img src="assets/proyectos/n8n-workflow-pro.svg" alt="n8n Workflow Pro: Skill para Claude que convierte lo que pides en un flujo de n8n listo para importar, con manejo de errores, reintentos y validación." width="100%"></a></td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top"><a href="https://github.com/MateoMG-cmd/weddell-rustudio"><img src="assets/proyectos/weddell-rustudio.svg" alt="Weddell Rustudio: Voz, imagen y video con IA en tu computadora: texto a voz, clonación, transcripción, doblaje, FLUX y Wan 2.2. Gratis y de código abierto." width="100%"></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/MateoMG-cmd/claude-skills"><img src="assets/proyectos/claude-skills.svg" alt="Claude Skills: Skills para Claude: crea flujos de n8n listos para importar y revisa si tus claves están a la vista de los agentes de IA." width="100%"></a></td>
     <td width="50%"></td>
   </tr>
 </table>
