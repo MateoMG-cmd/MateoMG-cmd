@@ -23,7 +23,7 @@ Construyo producto de punta a punta: desde la interfaz hasta el servidor que la 
   </tr>
   <tr>
     <td width="50%" valign="top"><a href="https://github.com/MateoMG-cmd/weddell-rustudio"><img src="assets/proyectos/weddell-rustudio.svg" alt="Weddell Rustudio: Voz, imagen y video con IA en tu computadora: texto a voz, clonación, transcripción, doblaje, FLUX y Wan 2.2. Gratis y de código abierto." width="100%"></a></td>
-    <td width="50%" valign="top"><a href="https://github.com/MateoMG-cmd/RustBar"><img src="assets/proyectos/RustBar.svg" alt="RustBar: Personaliza la barra de tareas de Windows 11 gastando lo mínimo. Escrito en Rust." width="100%"></a></td>
+    <td width="50%"></td>
   </tr>
 </table>
 <!-- PROYECTOS:FIN -->
